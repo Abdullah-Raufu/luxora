@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Luxora — considered lighting for ceilings, walls, tables, gardens and everyday rooms. Explore collections, request a quote, and find the right glow for your space." />
+  <title>Luxora — Light with intention</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Rotating announcement strip -->
+  <div class="announce" id="announce" aria-label="Announcements">
+    <span class="announce-dot" aria-hidden="true"></span>
+    <span id="announce-text">Free delivery on orders over $500</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Luxora home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M18.4 2 7 18h7l-2.4 12L25 13.5h-7.4L18.4 2Z"/></svg>
+        </span>
+        <span class="brand-word"><strong>LUXORA</strong><span>LIGHTING STUDIO</span></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#top">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-drop-toggle" type="button" aria-expanded="false" aria-controls="nav-panel">
+            Collections <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="nav-panel" id="nav-panel" hidden>
+            <a href="#collections" data-jump="all">All lighting</a>
+            <a href="#collections" data-jump="ceiling">Ceiling lights</a>
+            <a href="#collections" data-jump="wall">Wall lights</a>
+            <a href="#collections" data-jump="lamps">Lamps</a>
+            <a href="#collections" data-jump="outdoor">Outdoor lights</a>
+            <a href="#collections" data-jump="fans">Fans</a>
+            <a href="#collections" data-jump="accents">Home accents</a>
+          </div>
+        </div>
+        <a href="#gallery">Gallery</a>
+        <a href="#offers">Offers</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="search-open" type="button" aria-label="Search products" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+        </button>
+        <a class="btn btn-sm btn-solid header-cta" href="#contact">Get a quote</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Made for the way you live</p>
+          <h1 id="hero-title">Light that gives a room <em>its own rhythm.</em></h1>
+          <p class="hero-lede">Chandeliers with presence, bedside lamps with warmth, and ceiling fixtures that simply disappear into the room. Chosen for homes, studios, hotels and the spaces in between.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#collections">Explore collections <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#contact">Request a quote</a>
+          </div>
+          <div class="hero-foot">
+            <div class="hero-price"><span>Starting at</span><strong>$100</strong></div>
+            <div class="hero-note"><span class="tick" aria-hidden="true">✓</span> 5–15 year durability on selected designs</div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Featured lighting designs">
+          <div class="hero-frame hero-frame-main">
+            <img src="img/ceiling%20lights.jpeg" alt="Ceiling light collection" fetchpriority="high" />
+          </div>
+          <div class="hero-frame hero-frame-small">
+            <img src="img/chander.jpg" alt="Chandelier detail" />
+          </div>
+          <div class="hero-frame hero-frame-wide">
+            <img src="img/lamps.avif" alt="Table and bedside lamps" />
+          </div>
+          <div class="hero-badge"><span>Est.</span><strong>2024</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="Why clients choose us">
+      <div class="wrap stats-grid">
+        <div class="stat"><strong>06</strong><span>Curated collections</span></div>
+        <div class="stat"><strong>40+</strong><span>Lighting designs</span></div>
+        <div class="stat"><strong>15y</strong><span>Peak lifespan</span></div>
+        <div class="stat"><strong>24h</strong><span>Quote response goal</span></div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section" id="about" aria-labelledby="intro-title">
+      <div class="wrap intro-grid">
+        <div class="intro-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 01 — Our approach</p>
+          <h2 id="intro-title">Good light is <em>never an afterthought.</em></h2>
+          <p>We start with the room, not the catalogue. How it's used, what it needs to feel like at 7am versus 9pm, and which fixture can carry that mood without shouting for attention.</p>
+          <p>From first sketch to replacement parts, Luxora keeps the whole project simple: honest specifications, practical guidance, and fixtures built to stay useful.</p>
+          <a class="text-link" href="#why">See how we work <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="intro-figure reveal">
+          <img src="img/chander.jpg" alt="A statement chandelier in a finished interior" loading="lazy" />
+          <figcaption>Statement pieces, scaled to the room — not the other way around.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="collections section" id="collections" aria-labelledby="collections-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> The collection</p>
+            <h2 id="collections-title">Find the right light <em>for every room.</em></h2>
+          </div>
+          <p class="section-head-note">Six families, one consistent idea: useful light with a point of view. Filter, browse, then tell us what you need.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Product categories" id="filter-bar"></div>
+
+        <div class="carousel-shell">
+          <div class="carousel-track" id="product-track" role="region" aria-live="polite" aria-label="Products"></div>
+          <button class="carousel-btn prev" id="carousel-prev" type="button" aria-label="Previous products">←</button>
+          <button class="carousel-btn next" id="carousel-next" type="button" aria-label="Next products">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LED HIGHLIGHTS -->
+    <section class="led section" aria-labelledby="led-title">
+      <div class="wrap">
+        <div class="section-head compact reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Led, considered</p>
+            <h2 id="led-title">Three ways to <em>use light.</em></h2>
+          </div>
+        </div>
+        <div class="led-grid">
+          <a class="led-tile reveal" href="#collections" data-jump="accents">
+            <img src="img/smart%20light1.jpg" alt="Decorative LED lighting" loading="lazy" />
+            <span class="led-overlay"><strong>Decoration</strong><small>Accent &amp; mood light</small></span>
+          </a>
+          <a class="led-tile reveal" href="#collections" data-jump="lamps">
+            <img src="img/smart%20light2.jpg" alt="Smart LED lighting" loading="lazy" />
+            <span class="led-overlay"><strong>Smart</strong><small>Control the atmosphere</small></span>
+          </a>
+          <a class="led-tile reveal" href="#collections" data-jump="outdoor">
+            <img src="img/outdoorlight.jpg" alt="Outdoor LED lighting" loading="lazy" />
+            <span class="led-overlay"><strong>Outdoor</strong><small>Weather-ready glow</small></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section section" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> The exhibition</p>
+            <h2 id="gallery-title">Rooms, <em>lit well.</em></h2>
+          </div>
+          <p class="section-head-note">A small visual diary of chandeliers, wall light and quiet corners. Select any image to look closer.</p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section class="offers section" id="offers" aria-labelledby="offers-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Current offers</p>
+            <h2 id="offers-title">A little more <em>light for less.</em></h2>
+          </div>
+          <p class="section-head-note">Selected designs only. Ask us for the full list and current stock.</p>
+        </div>
+        <div class="offer-grid">
+          <article class="offer-card reveal">
+            <div class="offer-img"><img src="img/offer1.jpg" alt="Chandelier offer" loading="lazy" /><span class="offer-stamp">−20%</span></div>
+            <div class="offer-body">
+              <h3>Statement chandeliers</h3>
+              <p>Elegant pieces for dining rooms and entrance halls, now at twenty percent off the selected range.</p>
+              <a class="text-link" href="#contact">Claim this offer <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="offer-card reveal">
+            <div class="offer-img"><img src="img/offer2.jpg" alt="Smart lighting offer" loading="lazy" /><span class="offer-stamp">−30%</span></div>
+            <div class="offer-body">
+              <h3>Smart lighting sets</h3>
+              <p>Upgrade the everyday with controllable, warm dimmable light. Thirty percent off complete sets.</p>
+              <a class="text-link" href="#contact">Claim this offer <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="offer-card reveal">
+            <div class="offer-img"><img src="img/offer3.jpg" alt="Outdoor lighting offer" loading="lazy" /><span class="offer-stamp">4 + 1</span></div>
+            <div class="offer-body">
+              <h3>Outdoor collection</h3>
+              <p>Buy four outdoor fixtures and add a fifth on us. Built for porches, paths and evening dining.</p>
+              <a class="text-link" href="#contact">Claim this offer <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="why section" id="why" aria-labelledby="why-title">
+      <div class="wrap why-grid">
+        <div class="why-intro reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 02 — The details</p>
+          <h2 id="why-title">Support that <em>outlasts the fitting.</em></h2>
+          <p>A light is only as good as the help behind it. Here's what comes with every Luxora project.</p>
+        </div>
+        <div class="why-list">
+          <article class="why-item reveal"><span class="why-num">01</span><div><h3>Tested production</h3><p>CE, ROHS, VDE, UL, SAA and TUV standards across our selected manufacturing partners.</p></div></article>
+          <article class="why-item reveal"><span class="why-num">02</span><div><h3>Design guidance</h3><p>Help with scale, finish, brightness and layering so the fixture suits the room it lives in.</p></div></article>
+          <article class="why-item reveal"><span class="why-num">03</span><div><h3>Spare-part care</h3><p>Replacement components and practical aftercare keep a project maintainable for years.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Start a project</p>
+          <h2 id="contact-title">Tell us about <em>your space.</em></h2>
+          <p>Share a few details and we'll come back with options, specifications and pricing — usually within a working day.</p>
+          <div class="contact-details">
+            <div><span>Email</span><a href="mailto:raufuabdullahmail@gmail.com">raufuabdullahmail@gmail.com</a></div>
+            <div><span>WhatsApp</span><a href="https://wa.me/2348035486527?text=Hello%20Luxora%2C%20I%27d%20like%20to%20ask%20about%20your%20lighting." target="_blank" rel="noopener">2348035486527 ↗</a></div>
+            <div><span>Hours</span><p>Mon – Sat, 9:00 – 18:00</p></div>
+            <div><span>Based in</span><p>Nigeria · shipping worldwide</p></div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field-row">
+            <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required /></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="phone">Phone <span class="optional">optional</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+00 000 000 0000" /></div>
+            <div class="field">
+              <label for="interest">Interested in</label>
+              <select id="interest" name="interest">
+                <option value="">Choose a collection</option>
+                <option>Ceiling lights</option><option>Wall lights</option><option>Lamps</option>
+                <option>Outdoor lights</option><option>Fans</option><option>Home accents</option><option>Something else</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="message">Project details</label><textarea id="message" name="message" rows="5" placeholder="Room size, style, timeline, anything we should know…" required></textarea></div>
+          <button class="btn btn-solid btn-block" type="submit">Send inquiry <span aria-hidden="true">→</span></button>
+          <p class="form-hint">Sending opens Gmail with your inquiry ready — just press Send. Prefer chat? <a href="https://wa.me/2348035486527?text=Hello%20Luxora%2C%20I%27d%20like%20to%20ask%20about%20your%20lighting." target="_blank" rel="noopener">Message us on WhatsApp</a>.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M18.4 2 7 18h7l-2.4 12L25 13.5h-7.4L18.4 2Z"/></svg></span><span class="brand-word"><strong>LUXORA</strong><span>LIGHTING STUDIO</span></span></a>
+        <p>Considered lighting for ceilings, walls, tables and gardens. Built to be lived with, not just looked at.</p>
+      </div>
+      <div class="footer-col"><h3>Explore</h3><a href="#collections">Collections</a><a href="#gallery">Gallery</a><a href="#offers">Offers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div class="footer-col"><h3>Collections</h3><a href="#collections" data-jump="ceiling">Ceiling</a><a href="#collections" data-jump="wall">Wall</a><a href="#collections" data-jump="lamps">Lamps</a><a href="#collections" data-jump="outdoor">Outdoor</a><a href="#collections" data-jump="fans">Fans</a></div>
+      <div class="footer-col"><h3>Say hello</h3><a href="mailto:raufuabdullahmail@gmail.com">raufuabdullahmail@gmail.com</a><a href="https://wa.me/2348035486527?text=Hello%20Luxora%2C%20I%27d%20like%20to%20ask%20about%20your%20lighting." target="_blank" rel="noopener">WhatsApp: 2348035486527</a><p>Nigeria</p><a class="footer-quote" href="#contact">Request a quote ↗</a></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year">2026</span> Luxora. All rights reserved.</span><span>Light with intention.</span></div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">↑</button>
+
+  <!-- Search dialog -->
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="search-box">
+      <div class="search-head"><h2 id="search-title">Search lighting</h2><button class="icon-btn" id="search-close" type="button" aria-label="Close search">×</button></div>
+      <form id="search-form" role="search">
+        <label class="sr-only" for="search-input">Search products</label>
+        <input id="search-input" type="search" placeholder="Try “chandelier”, “wall”, “$300”…" autocomplete="off" />
+      </form>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </dialog>
+
+  <!-- Lightbox dialog -->
+  <dialog class="lightbox" id="lightbox" aria-label="Gallery image viewer">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image">×</button>
+    <button class="lightbox-nav prev" id="lightbox-prev" type="button" aria-label="Previous image">←</button>
+    <figure><img id="lightbox-img" src="" alt="" /><figcaption id="lightbox-caption"></figcaption></figure>
+    <button class="lightbox-nav next" id="lightbox-next" type="button" aria-label="Next image">→</button>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
